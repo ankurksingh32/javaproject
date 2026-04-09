@@ -1,0 +1,12 @@
+package practice;
+
+public class Conversion {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		char c='a';
+		System.out.println();
+		
+	}
+
+}
